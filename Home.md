@@ -6,9 +6,12 @@
 2. Instalar Rust https://doc.rust-lang.org/book/ch01-01-installation.html​
 3. Instalar Anchor: ​
 
-`cargo install --git https://github.com/project-serum/anchor anchor-cli --locked​`
+`cargo install --git https://github.com/project-serum/anchor anchor-cli --locked
 
-`cargo install --git https://github.com/project-serum/anchor --tag v0.25.0 anchor-cli --locked​`
+cargo install --git https://github.com/project-serum/anchor --tag v0.25.0 anchor-cli --locked
+
+​`
+
 
 `anchor --version​`
 4. Instalar Node y Mocha: ​
