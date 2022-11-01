@@ -19,21 +19,39 @@ cargo --version
 3. Instalar [Anchor](https://book.anchor-lang.com/getting_started/installation.html): ​
 
 ```
+sudo apt-get update && sudo apt-get upgrade && sudo apt-get install -y pkg-config build-essential libudev-dev libssl-dev
 cargo install --git https://github.com/project-serum/anchor anchor-cli --locked
-cargo install --git https://github.com/project-serum/anchor --tag v0.25.0 anchor-cli --locked​
+cargo install --git https://github.com/project-serum/anchor --tag v0.25.0 anchor-cli --locked
 anchor --version​
 ```
 4. Instalar Node y Mocha: ​
 ```
-npm install -g mocha
+sudo apt install nodejs npm
+sudo npm install -g mocha
 ```
-5. Crear una billetera de Solana local​
+5. Crear una billetera de Solana local​:
 ```
 solana-keygen new​
 solana config get​
 solana address​
 ```
 
-
 ## Ejecutar dApp
 
+1. Clonar el repositorio:
+```
+git clone https://github.com/andes-blockchain-lab/solana-hello-world
+```
+
+2. Abrir el repositorio en VSCode u otro editor de texto.
+
+En WSL2 se puede abrir VSCode en windows para poder editar los archivos de una forma más fácil:
+```
+cd solana-hello-world/
+code .
+```
+3. En el archivo Anchor.toml se debe cambiar la dirección de la wallet local por la que generó solana:
+
+![image](https://user-images.githubusercontent.com/41241094/199248277-f2cc590c-d06b-4d1d-8d80-a53e7fa6503e.png)
+
+4. 
