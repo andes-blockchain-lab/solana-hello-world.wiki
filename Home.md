@@ -38,20 +38,43 @@ solana address​
 
 ## Ejecutar dApp
 
-1. Clonar el repositorio:
+**1. Clonar el repositorio:**
 ```
 git clone https://github.com/andes-blockchain-lab/solana-hello-world
 ```
 
-2. Abrir el repositorio en VSCode u otro editor de texto.
+**2. Abrir el repositorio en VSCode u otro editor de texto.**
 
 En WSL2 se puede abrir VSCode en windows para poder editar los archivos de una forma más fácil:
 ```
 cd solana-hello-world/
 code .
 ```
-3. En el archivo Anchor.toml se debe cambiar la dirección de la wallet local por la que generó solana:
+**3. En el archivo Anchor.toml se debe cambiar la dirección de la wallet local por la que generó solana:**
 
 ![image](https://user-images.githubusercontent.com/41241094/199248277-f2cc590c-d06b-4d1d-8d80-a53e7fa6503e.png)
 
-4. 
+**4. Ejecutar las pruebas unitarias:**
+
+Primero hay que tener balance en la red de Solana para hacer deploy del programa sobre el que se harán las pruebas. El [cluster](https://docs.solana.com/clusters) de devnet permite probar las aplicaciones generando tokens de SOL que no son reales. 
+
+```
+solana config set --url https://api.devnet.solana.com
+solana airdrop 1
+solana balance
+```
+Luego, ejecutar las pruebas con mínimo 2 SOL de balance:
+
+```
+cd solana-artworks/
+anchor test
+```
+
+**5. Deploy del programa en la devnet:**
+
+```
+anchor deploy
+```
+
+
+
