@@ -7,7 +7,7 @@ Note que se hace uso de Rust como lenguaje de programación para Solana y Anchor
 
 1. Instalar [Solana](https://docs.solana.com/cli/install-solana-cli-tools​)
 ```
-sh -c "$(curl -sSfL https://release.solana.com/v1.14.6/install)"
+sh -c "$(curl -sSfL https://release.solana.com/v1.8.16/install)"
 ```
 2. Instalar [Rust](https://doc.rust-lang.org/book/ch01-01-installation.html​)
 ```
@@ -20,10 +20,13 @@ cargo --version
 
 ```
 sudo apt-get update && sudo apt-get upgrade && sudo apt-get install -y pkg-config build-essential libudev-dev libssl-dev
-cargo install --git https://github.com/project-serum/anchor anchor-cli --locked
-cargo install --git https://github.com/project-serum/anchor --tag v0.25.0 anchor-cli --locked
+cargo install --git https://github.com/project-serum/anchor --tag v0.21.0 anchor-cli --locked
 anchor --version​
 ```
+
+wget http://nz2.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
+sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
+
 4. Instalar Node y Mocha: ​
 ```
 sudo apt install nodejs npm
@@ -75,6 +78,10 @@ anchor test
 ```
 anchor deploy
 ```
+Se obtendrá el program id
+
+![image](https://user-images.githubusercontent.com/41241094/200174811-3887067b-14cf-4183-ae72-21e5cd73fcc4.png)
+
 
 
 
