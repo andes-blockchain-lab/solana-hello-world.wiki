@@ -1,5 +1,5 @@
 # Ejecución del prototipo
-Este tutorial está diseñado para Linux haciendo uso de [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install). En caso de que se use otro sistema operativo es posible encontrar las instrucciones en la página de instalación.
+Este tutorial está diseñado para Linux haciendo uso de [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install) Ubuntu 20.04. En caso de que se use otro sistema operativo es posible encontrar las instrucciones en la página de instalación.
 
 ## Instalar dependencias
 
