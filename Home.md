@@ -99,4 +99,4 @@ En react/public/solana_artworks.ts se debe colocar el program id en el atributo 
 yarn
 yarn dev
 ```
-Finalmente, en localhost:3000 debe estar funcionando la aplicación. Se debe tener la extensión de metamask instalada y cambiar el cluster de solana a devnet o localnet según sea el caso. 
+Finalmente, en localhost:3000 debe estar funcionando la aplicación. Se debe tener la extensión de Phantom instalada y cambiar el cluster de solana a devnet o localnet según sea el caso. 
