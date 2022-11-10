@@ -1,15 +1,20 @@
 # Ejecución del prototipo
-Este tutorial está diseñado para Linux haciendo uso de [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install) Ubuntu 20.04. En caso de que se use otro sistema operativo es posible encontrar las instrucciones en la página de instalación.
+Este tutorial ha sido probado en Linux, distribución Ubuntu 20.04.05 LTS. Se hace uso de [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install) en Windows 10 para virtualizar Linux. En caso de que se use otro sistema operativo es posible encontrar las instrucciones en la página de instalación.
 
 ## Instalar dependencias
 
 Note que se hace uso de Rust como lenguaje de programación para Solana y Anchor como framework, el cual facilita el desarrollo de dApps y la exportación del [IDL](https://en.wikipedia.org/wiki/Interface_description_language) que luego el front utilizará para comunicarse con el programa en Solana.
 
 1. Instalar [Solana](https://docs.solana.com/cli/install-solana-cli-tools​)
+
+Se utiliza la versión 1.8.16 de Solana.
+
 ```
 sh -c "$(curl -sSfL https://release.solana.com/v1.8.16/install)"
 ```
 2. Instalar [Rust](https://doc.rust-lang.org/book/ch01-01-installation.html​)
+
+Se utiliza la versión 1.2 del protocolo TLS para Rust.
 ```
 curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 source $HOME/.cargo/env
@@ -18,16 +23,18 @@ cargo --version
 ```
 3. Instalar [Anchor](https://book.anchor-lang.com/getting_started/installation.html): ​
 
+Se utiliza la versión 0.21.0 de Anchor.
+
 ```
 sudo apt-get update && sudo apt-get upgrade && sudo apt-get install -y pkg-config build-essential libudev-dev libssl-dev
 cargo install --git https://github.com/project-serum/anchor --tag v0.21.0 anchor-cli --locked
 anchor --version​
 ```
 
-wget http://nz2.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
-sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
-
 4. Instalar Node y Mocha: ​
+
+Mocha se utiliza para las pruebas unitarias. 
+
 ```
 sudo apt install nodejs npm
 sudo npm install -g mocha
