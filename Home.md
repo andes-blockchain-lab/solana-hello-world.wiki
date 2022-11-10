@@ -82,6 +82,21 @@ Se obtendrá el program id
 
 ![image](https://user-images.githubusercontent.com/41241094/200174811-3887067b-14cf-4183-ae72-21e5cd73fcc4.png)
 
+Luego, hacer deploy nuevamente con el id generado:
 
+```
+anchor build
+anchor deploy
+```
 
+**6. Colocar el program id en el front:**
 
+En react/public/solana_artworks.ts se debe colocar el program id en el atributo metadata.
+
+**7. Ejecutar el front:**
+
+```
+yarn
+yarn dev
+```
+Finalmente, en localhost:3000 debe estar funcionando la aplicación. Se debe tener la extensión de metamask instalada y cambiar el cluster de solana a devnet o localnet según sea el caso. 
