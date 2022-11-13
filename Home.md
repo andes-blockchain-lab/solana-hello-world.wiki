@@ -150,7 +150,7 @@ Debe retornar el mismo program id.
 
 **6. Colocar el program id en el front:**
 
-En react/public/solana_artworks.ts, línea 51 y 105, se debe colocar el program id en el atributo metadata.
+En `react/public/solana_artworks.ts`, línea 51 y 105, se debe colocar el program id en el atributo metadata.
 
 ![image](https://user-images.githubusercontent.com/41241094/201533161-7e2e0381-8e61-4ee8-96ce-6aea44b82669.png)
 
