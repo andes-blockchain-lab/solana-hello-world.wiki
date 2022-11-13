@@ -1,7 +1,7 @@
 # Solana Hello World - Wiki
 
-- [Explicación del programa](ExplicacionPrograma)
-- [Ejecución del programa](EjecucionPrograma)
+- [Explicación del programa](Explicacion-del-programa)
+- [Ejecución del programa](Ejecucion-del-programa)
 
 # Ejecución del programa
 
