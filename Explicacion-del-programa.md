@@ -34,7 +34,11 @@ La lógica del programa está en #[program]. Super sirve para acceder a las func
 
 ![image](https://user-images.githubusercontent.com/41241094/201537752-3cad5a8c-fa08-4aea-a388-24086e2a653f.png)
 
-Las estructuras de datos de las cuentas en Solana se definen en las siguientes líneas de código, en este caso una imagen de un artista tiene una URL y un título. Utilizando el atributo #[derive(Accounts)] se deserializan las cuentas de Solana para que sean únicas y se generan automáticamente nuevos elementos sobre los datos. Por otro lado, el usuario que va a pagar la transacción sobre el programa se obtiene de la PublicKey de la wallet. Space define el espacio total de la cuenta, primero hay 8 bytes del identificador de la cuenta, 32 bytes de la public key del dueño y el tamaño de la url de la imagen y el título. Los seeds sirven como identificador único de cada cuenta, por esto no es posible que un determinado usuario tenga dos obras de arte con el mismo nombre y la misma URL. 
+Las estructuras de datos de las cuentas en Solana se definen en las siguientes líneas de código, en este caso una imagen de un artista tiene una URL y un título. Utilizando el atributo #[derive(Accounts)] se deserializan las cuentas de Solana para que sean únicas y se generan automáticamente nuevos elementos sobre los datos. Por otro lado, el usuario que va a pagar la transacción sobre el programa se obtiene de la PublicKey de la wallet. 
+
+* Space define el espacio total de la cuenta, primero hay 8 bytes del identificador de la cuenta, 32 bytes de la public key del dueño y el tamaño de la url de la imagen y el título. 
+* Los seeds sirven como identificador único de cada cuenta, por esto no es posible que un determinado usuario tenga dos obras de arte con el mismo nombre y la misma URL. 
+* El bump representa los 8 bits adicionales en caso de que se requiera obtener una dirección válida por fuera de la [curva elíptica](https://docs.solana.com/developing/programming-model/calling-between-programs#hash-based-generated-program-addresses).
 
 ![image](https://user-images.githubusercontent.com/41241094/201537782-5053a444-c671-4f15-ada7-1227bad57d63.png)
 
