@@ -37,6 +37,8 @@ Escribir en el archivo
 default=usuario
 ```
 
+Guardar con `Control + X` y luego presionar `Y`
+
 Reiniciar la distribución
 
 ```
