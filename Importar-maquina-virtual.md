@@ -5,13 +5,13 @@
 
 `Click derecho > Abrir en terminal`
 
-**3. Listar las distribuciones instaladas**
+**3. Listar las distribuciones instaladas:**
 
 ```
 wsl --list
 ```
 
-**4. Importar la distribución**
+**4. Importar la distribución:**
 
 El nombre de la distribución debe ser distinto al de las otras distribuciones instaladas, en caso de que haya.
 
@@ -19,7 +19,7 @@ El nombre de la distribución debe ser distinto al de las otras distribuciones i
 wsl --import NombreDistribución C:\Users\NombreUsuarioWindows\Distros Ubuntu-Solana.tar
 ```
 
-**5. Ejecutar la distribución**
+**5. Ejecutar la distribución:**
 
 ```
 wsl --distribution NombreDistribución
