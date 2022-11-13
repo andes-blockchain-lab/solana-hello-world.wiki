@@ -1,7 +1,9 @@
 
 **1. Dirigirse al [link](https://uniandes-my.sharepoint.com/:u:/g/personal/fs_rojas_uniandes_edu_co/EX-8TYaU0NtKlqhinVT6LMYBLh7pQRVvnsRYIvbNqPq9FA?e=lwdfAI) de descarga.**
 
-**2. Abrir una consola en la dirección dónde está el archivo descargado. **
+**2. Abrir una consola en la dirección dónde está el archivo descargado:**
+
+`Click derecho > Abrir en terminal`
 
 **3. Listar las distribuciones instaladas**
 
