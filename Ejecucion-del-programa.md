@@ -4,7 +4,7 @@ Este tutorial ha sido probado en Linux, distribución Ubuntu 22.04.1 LTS. Se hac
 
 Note que se hace uso de Rust como lenguaje de programación para Solana y Anchor como framework, el cual facilita el desarrollo de dApps y la exportación del [IDL](https://en.wikipedia.org/wiki/Interface_description_language), que luego el front utilizará para comunicarse con el programa en Solana.
 
-**1. Instalar [Solana](https://docs.solana.com/cli/install-solana-cli-tools​)**
+**1. Instalar [Solana](https://docs.solana.com/cli/install-solana-cli-tools​):**
 
 Se utiliza la versión 1.8.16 de Solana.
 
@@ -12,7 +12,7 @@ Se utiliza la versión 1.8.16 de Solana.
 sh -c "$(curl -sSfL https://release.solana.com/v1.8.16/install)"
 ```
 
-**2. Instalar [Rust](https://doc.rust-lang.org/book/ch01-01-installation.html​)**
+**2. Instalar [Rust](https://doc.rust-lang.org/book/ch01-01-installation.html​):**
 
 Se utiliza la versión 1.2 del protocolo TLS para Rust.
 
@@ -23,7 +23,7 @@ rustup --version
 cargo --version
 ```
 
-**3. Instalar [Anchor](https://book.anchor-lang.com/getting_started/installation.html)**
+**3. Instalar [Anchor](https://book.anchor-lang.com/getting_started/installation.html):**
 
 Se utiliza la versión 0.21.0 de Anchor.
 
@@ -33,7 +33,7 @@ cargo install --git https://github.com/project-serum/anchor --tag v0.21.0 anchor
 anchor --version​
 ```
 
-**4. Instalar Node, Mocha y Yarn**
+**4. Instalar Node, Mocha y Yarn:**
 
 Mocha se utiliza para las pruebas unitarias. Yarn como manejador de dependencias. 
 
@@ -64,7 +64,7 @@ npm install -global mocha
 npm install -global yarn
 ```
 
-**5. Crear una billetera de Solana local​**
+**5. Crear una billetera de Solana local​:**
 
 Será la wallet desde dónde se crearán los programas a través del CLI de solana, como se hace deployment en un cluster de pruebas (localnet) se puede generar una nueva billetera sin necesidad de asignar una "passphrase"
 
