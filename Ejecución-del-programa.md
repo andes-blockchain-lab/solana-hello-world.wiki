@@ -107,6 +107,13 @@ yarn
 anchor test
 ```
 
+En nuevas versiones de Linux puede haber un error del paquete openssl, para corregirlo:
+
+``
+wget http://nz2.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
+sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
+```
+
 Si aparece algún error de alguna dependencia, agregar mocha y volver a ejecutar las pruebas unitarias:
 
 ```
