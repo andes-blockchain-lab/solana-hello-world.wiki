@@ -33,7 +33,7 @@ cargo install --git https://github.com/project-serum/anchor --tag v0.21.0 anchor
 anchor --version​
 ```
 
-**4. Instalar Node, Mocha y Yarn **
+**4. Instalar Node, Mocha y Yarn**
 
 Mocha se utiliza para las pruebas unitarias. Yarn como manejador de dependencias. 
 
@@ -64,7 +64,7 @@ npm install -global mocha
 npm install -global yarn
 ```
 
-** 5. Crear una billetera de Solana local​ **
+**5. Crear una billetera de Solana local​**
 
 Será la wallet desde dónde se crearán los programas a través del CLI de solana, como se hace deployment en un cluster de pruebas (localnet) se puede generar una nueva billetera sin necesidad de asignar una "passphrase"
 
