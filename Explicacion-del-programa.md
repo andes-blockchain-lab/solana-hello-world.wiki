@@ -12,7 +12,7 @@ En node_modules, las librerías necesarias para las pruebas, ya que en la carpet
 
 En programs, se encuentran todos los programas, en este caso solo hay uno creado que se llama solana-artworks, y dentro de esta carpeta hay un archivo rust en el que se define el programa. Cargo.toml es el archivo de configuración de los paquetes y dependencias de Rust. Xargo.toml es otro archivo de configuración sobre el compilador de Rust.
 
-* En target se encuentra el build del programa de Solana. Dentro de la carpeta types está el archivo typescript con la interfaz que utiliza el front para comunicarse con el programa de Solana.
+En target se encuentra el build del programa de Solana. Dentro de la carpeta types está el archivo typescript con la interfaz que utiliza el front para comunicarse con el programa de Solana.
 
 Por último, en la carpeta principal hay varios archivos de configuración, entre estos Anchor.toml para definir la configuración general del workspace, y Cargo.toml indica la dirección de los programas del workspace.
 
