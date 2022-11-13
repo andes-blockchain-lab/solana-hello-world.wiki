@@ -1,15 +1,15 @@
 
-1. Dirigirse al link de descarga.
+**1. Dirigirse al [link](https://uniandes-my.sharepoint.com/:u:/g/personal/fs_rojas_uniandes_edu_co/EX-8TYaU0NtKlqhinVT6LMYBLh7pQRVvnsRYIvbNqPq9FA?e=lwdfAI) de descarga.**
 
-2. Abrir una consola en la dirección dónde está el archivo descargado. 
+**2. Abrir una consola en la dirección dónde está el archivo descargado. **
 
-3. Listar las distribuciones instaladas
+**3. Listar las distribuciones instaladas**
 
 ```
 wsl --list
 ```
 
-4. Importar la distribución
+**4. Importar la distribución**
 
 El nombre de la distribución debe ser distinto al de las otras distribuciones instaladas, en caso de que haya.
 
@@ -17,7 +17,7 @@ El nombre de la distribución debe ser distinto al de las otras distribuciones i
 wsl --import NombreDistribución C:\Users\NombreUsuarioWindows\Distros Ubuntu-Solana.tar
 ```
 
-5. Ejecutar la distribución
+**5. Ejecutar la distribución**
 
 ```
 wsl --distribution NombreDistribución
