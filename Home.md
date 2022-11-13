@@ -99,10 +99,12 @@ solana config set --url http://localhost:8899
 solana airdrop 1000
 solana balance
 ```
+
 Luego, ejecutar las pruebas con mínimo 2 SOL de balance:
 
 ```
 cd solana-artworks/
+yarn
 anchor test
 ```
 
@@ -113,7 +115,20 @@ yarn add ts-mocha
 anchor test
 ```
 
+Este debe ser el resultado:
+
+![image](https://user-images.githubusercontent.com/41241094/201535200-5528a44d-e70b-4718-bc44-6ead0433a743.png)
+
+
 **5. Deploy del programa en localnet:**
+
+En una nueva terminal, ejecutar el validador de solana local:
+
+```
+solana-test-validator
+```
+
+Volver a la terminal anterior y ejecutar:
 
 ```
 anchor deploy
@@ -174,4 +189,6 @@ Se puede agregar las obras de arte. Como el "seed" o la forma de identificar cad
 
 ![image](https://user-images.githubusercontent.com/41241094/201534551-579896ad-2bb5-47c0-9517-26647620cf26.png)
 
-Las obras que se hayan agregado están en la pantalla de inicio. 
+Las obras agregadas estarán en la pantalla de inicio. 
+
+![image](https://user-images.githubusercontent.com/41241094/201535401-6e96cfbc-b8b6-4b5e-a5e7-a1baebf9e50f.png)
