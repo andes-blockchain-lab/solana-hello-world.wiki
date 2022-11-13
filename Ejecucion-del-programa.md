@@ -11,15 +11,18 @@ Se utiliza la versión 1.8.16 de Solana.
 ```
 sh -c "$(curl -sSfL https://release.solana.com/v1.8.16/install)"
 ```
+
 2. Instalar [Rust](https://doc.rust-lang.org/book/ch01-01-installation.html​)
 
 Se utiliza la versión 1.2 del protocolo TLS para Rust.
+
 ```
 curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 source $HOME/.cargo/env
 rustup --version
 cargo --version
 ```
+
 3. Instalar [Anchor](https://book.anchor-lang.com/getting_started/installation.html): ​
 
 Se utiliza la versión 0.21.0 de Anchor.
@@ -74,6 +77,7 @@ solana address​
 ## Ejecutar dApp
 
 **1. Clonar el repositorio:**
+
 ```
 git clone https://github.com/andes-blockchain-lab/solana-hello-world
 ```
@@ -81,10 +85,12 @@ git clone https://github.com/andes-blockchain-lab/solana-hello-world
 **2. Abrir el repositorio en VSCode u otro editor de texto.**
 
 En WSL2 se puede abrir VSCode en windows para poder editar los archivos de una forma más fácil:
+
 ```
 cd solana-hello-world/
 code .
 ```
+
 **3. En el archivo Anchor.toml se debe cambiar la ruta de la wallet local por la que generó solana:**
 
 ![image](https://user-images.githubusercontent.com/41241094/199248277-f2cc590c-d06b-4d1d-8d80-a53e7fa6503e.png)
@@ -109,7 +115,7 @@ anchor test
 
 En nuevas versiones de Linux puede haber un error del paquete openssl, para corregirlo:
 
-``
+```
 wget http://nz2.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
 sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.16_amd64.deb
 ```
