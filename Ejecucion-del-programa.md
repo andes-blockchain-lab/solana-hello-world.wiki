@@ -23,7 +23,7 @@ rustup --version
 cargo --version
 ```
 
-**3. Instalar [Anchor](https://book.anchor-lang.com/getting_started/installation.html) **
+**3. Instalar [Anchor](https://book.anchor-lang.com/getting_started/installation.html)**
 
 Se utiliza la versión 0.21.0 de Anchor.
 
