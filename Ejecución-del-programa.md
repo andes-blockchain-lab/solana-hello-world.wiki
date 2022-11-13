@@ -1,4 +1,3 @@
-# Ejecución del prototipo
 Este tutorial ha sido probado en Linux, distribución Ubuntu 22.04.1 LTS. Se hace uso de [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install) en Windows 10 para virtualizar Linux. En caso de que se use otro sistema operativo es posible encontrar las instrucciones en la página de instalación.
 
 ## Instalar dependencias
