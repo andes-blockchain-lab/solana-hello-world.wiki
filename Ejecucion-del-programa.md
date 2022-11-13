@@ -55,7 +55,9 @@ nvm install --lts
 node --version && npm --version
 ```
 
-Si en Windows ya se tenía instalado npm, es posible que al utilizar el comando npm para instalar dependencias estas se instalen en Windows y no en Linux, para verificar que todo esté correcto es recomendado reiniciar WSL ejecutando `wsl --shutdown`, volver a abrir Ubuntu y ejecutar `which npm`. Debe salir como resultado `/home/usuario/.nvm/versions/node/v18.12.1/bin/npm`.
+Si en Windows ya se tenía instalado npm, es posible que al utilizar el comando npm para instalar dependencias estas se instalen en Windows y no en Linux, para verificar que todo esté correcto es recomendado reiniciar WSL ejecutando `wsl --shutdown`, volver a abrir Ubuntu y ejecutar `which npm`.
+
+Debe salir como resultado `/home/usuario/.nvm/versions/node/v18.12.1/bin/npm`.
 
 Instalar Mocha y Yarn
 
