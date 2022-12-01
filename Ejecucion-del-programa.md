@@ -99,26 +99,11 @@ code .
 
 **4. Ejecutar las pruebas unitarias:**
 
-En una nueva terminal, ejecutar el validador de solana local:
 
-```
-solana-test-validator
-```
-
-Luego, hay que tener balance en la red de Solana para hacer deploy del programa sobre el que se harán las pruebas. El [cluster](https://docs.solana.com/clusters) de localnet permite probar las aplicaciones generando tokens de SOL que no son reales. 
-
-```
-solana config set --url http://localhost:8899
-solana airdrop 1000
-solana balance
-```
-
-Por último, ejecutar las pruebas con mínimo 2 SOL de balance:
 
 ```
 cd solana-artworks/
 yarn
-anchor build
 anchor test
 ```
 
@@ -149,6 +134,13 @@ En una nueva terminal, ejecutar el validador de solana local:
 solana-test-validator
 ```
 
+Hay que tener balance en la red de Solana para hacer deploy del programa sobre el que se harán las pruebas. El [cluster](https://docs.solana.com/clusters) de localnet permite probar las aplicaciones generando tokens de SOL que no son reales. 
+
+```
+solana config set --url http://localhost:8899
+solana airdrop 1000
+solana balance
+```
 
 
 Volver a la terminal anterior y ejecutar:
